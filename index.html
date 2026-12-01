@@ -49,7 +49,6 @@
       "longitude": -68.1232
     },
     "openingHours": "Mo-Sa 09:00-18:00",
-    "priceRange": "USD 19.920 - USD 31.200",
     "areaServed": {
       "@type": "City",
       "name": "Plottier, Neuquén, Argentina"
@@ -584,102 +583,6 @@
       margin-top: 0.2rem;
     }
 
-    /* ─── PLANES DE PAGO ─────────────────────────── */
-    .precios { background: var(--bg-dark); }
-    .precios .section-tag { color: var(--accent); }
-    .precios .section-tag::before { background: var(--accent); }
-    .precios h2 { color: #fff; margin-bottom: 0.5rem; }
-    .precios-sub {
-      color: rgba(255,255,255,0.5);
-      margin-bottom: var(--space-xl);
-      font-size: 1rem;
-    }
-    .precios-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: var(--space-md);
-    }
-    .precio-card {
-      background: rgba(255,255,255,0.04);
-      border: 1px solid rgba(255,255,255,0.08);
-      border-radius: var(--radius-lg);
-      padding: var(--space-xl) var(--space-lg);
-      transition: background var(--transition), border-color var(--transition), transform var(--transition);
-      position: relative;
-      overflow: hidden;
-    }
-    .precio-card.featured {
-      background: rgba(122,171,110,0.12);
-      border-color: rgba(122,171,110,0.35);
-    }
-    .precio-card.featured::after {
-      content: 'Más elegido';
-      position: absolute; top: 1.25rem; right: 1.25rem;
-      background: var(--accent);
-      color: #fff;
-      font-size: 0.65rem; font-weight: 700;
-      letter-spacing: 0.1em; text-transform: uppercase;
-      padding: 0.25rem 0.75rem;
-      border-radius: 100px;
-    }
-    .precio-card:hover {
-      transform: translateY(-4px);
-      border-color: rgba(122,171,110,0.4);
-    }
-    .precio-plan {
-      font-size: 0.75rem; font-weight: 700;
-      letter-spacing: 0.15em; text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: var(--space-sm);
-    }
-    .precio-anticipo {
-      font-family: var(--font-display);
-      font-size: 3.5rem; font-weight: 300;
-      color: #fff; line-height: 1;
-      margin-bottom: 0.25rem;
-    }
-    .precio-anticipo span {
-      font-size: 1.2rem; vertical-align: super;
-      font-weight: 400;
-    }
-    .precio-desc {
-      font-size: 0.82rem;
-      color: rgba(255,255,255,0.45);
-      margin-bottom: var(--space-lg);
-    }
-    .precio-cuotas {
-      border-top: 1px solid rgba(255,255,255,0.07);
-      padding-top: var(--space-md);
-      display: flex; flex-direction: column; gap: 0.6rem;
-    }
-    .cuota-row {
-      display: flex; justify-content: space-between;
-      font-size: 0.85rem; color: rgba(255,255,255,0.65);
-    }
-    .cuota-row strong { color: #fff; }
-    .precio-contado {
-      background: linear-gradient(135deg, rgba(181,128,74,0.15), rgba(181,128,74,0.05));
-      border: 1px solid rgba(181,128,74,0.25);
-      border-radius: var(--radius-md);
-      padding: var(--space-md) var(--space-lg);
-      display: flex; justify-content: space-between; align-items: center;
-      margin-top: var(--space-md);
-    }
-    .contado-label {
-      font-size: 0.8rem; font-weight: 600;
-      letter-spacing: 0.1em; text-transform: uppercase;
-      color: var(--warm);
-    }
-    .contado-precio {
-      font-family: var(--font-display);
-      font-size: 2rem; font-weight: 400;
-      color: var(--warm);
-    }
-    .contado-descuento {
-      font-size: 0.75rem;
-      color: rgba(255,255,255,0.4);
-    }
-
     /* ─── TESTIMONIOS / INVERSORES ───────────────── */
     .inversores { background: var(--bg); }
     .inversores h2 { margin-bottom: var(--space-md); }
@@ -843,7 +746,6 @@
     }
     @media (max-width: 520px) {
       .stats-inner { grid-template-columns: 1fr 1fr; }
-      .precios-grid { grid-template-columns: 1fr; }
       .hero-title { font-size: 2.8rem; }
     }
   </style>
@@ -864,7 +766,6 @@
     <ul class="nav-links" id="navLinks">
       <li><a href="#lugar">Ubicación</a></li>
       <li><a href="#loteo">El Loteo</a></li>
-      <li><a href="#precios">Precios</a></li>
       <li><a href="#equipo">Nosotros</a></li>
       <li><a href="#contacto" class="nav-cta">Consultar</a></li>
     </ul>
@@ -1133,153 +1034,6 @@
     </div>
   </section>
 
-  <!-- PRECIOS -->
-  <section class="precios" id="precios">
-    <div class="container">
-      <p class="section-tag" data-reveal>Planes de pago</p>
-      <h2 data-reveal data-reveal-delay="1">Invertí como<br>más te convenga</h2>
-      <p class="precios-sub" data-reveal data-reveal-delay="2">
-        Financiación propia, sin banco. Lotes 12×30 m² — Valor lista: <strong style="color:#fff;">USD 24.000</strong>. En dólares o pesos al blue, cuotas fijas y consecutivas. El proyecto con mayor revalúo de los últimos 2 años en Plottier.
-      </p>
-
-      <!-- VALOR LISTA -->
-      <div style="display:flex;justify-content:center;margin-bottom:var(--space-lg);" data-reveal>
-        <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.12);border-radius:var(--radius-md);padding:1rem 2.5rem;text-align:center;">
-          <p style="font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.45);margin-bottom:0.3rem;">Valor Lista</p>
-          <p style="font-family:var(--font-display);font-size:2.2rem;font-weight:500;color:#fff;letter-spacing:-0.02em;">USD 24.000</p>
-          <p style="font-size:0.75rem;color:rgba(255,255,255,0.35);">Lote 12×30 m²</p>
-        </div>
-      </div>
-
-      <div class="precios-grid">
-
-        <!-- PLAN 30/70 -->
-        <div class="precio-card" data-reveal data-reveal-delay="1">
-          <p class="precio-plan">Plan 30 / 70</p>
-          <p class="precio-anticipo"><span>USD</span> 7.200</p>
-          <p class="precio-desc">Anticipo (30%) · saldo en cuotas</p>
-          <div class="precio-cuotas">
-            <div class="cuota-row">
-              <span>12 cuotas</span>
-              <div style="text-align:right;">
-                <strong>USD 1.167</strong>
-                <small style="display:block;font-size:0.7rem;color:rgba(255,255,255,0.35);">Total USD 21.204</small>
-              </div>
-            </div>
-            <div class="cuota-row">
-              <span>24 cuotas</span>
-              <div style="text-align:right;">
-                <strong>USD 640</strong>
-                <small style="display:block;font-size:0.7rem;color:rgba(255,255,255,0.35);">Total USD 22.560</small>
-              </div>
-            </div>
-            <div class="cuota-row">
-              <span>36 cuotas</span>
-              <div style="text-align:right;">
-                <strong>USD 467</strong>
-                <small style="display:block;font-size:0.7rem;color:rgba(255,255,255,0.35);">Total USD 24.012</small>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- PLAN 15/85 -->
-        <div class="precio-card featured" data-reveal data-reveal-delay="2">
-          <p class="precio-plan">Plan 15 / 85</p>
-          <p class="precio-anticipo"><span>USD</span> 3.600</p>
-          <p class="precio-desc">Anticipo (15%) · saldo en cuotas</p>
-          <div class="precio-cuotas">
-            <div class="cuota-row">
-              <span>12 cuotas</span>
-              <div style="text-align:right;">
-                <strong>USD 1.700</strong>
-                <small style="display:block;font-size:0.7rem;color:rgba(255,255,255,0.35);">Total USD 24.000</small>
-              </div>
-            </div>
-            <div class="cuota-row">
-              <span>24 cuotas</span>
-              <div style="text-align:right;">
-                <strong>USD 910</strong>
-                <small style="display:block;font-size:0.7rem;color:rgba(255,255,255,0.35);">Total USD 25.440</small>
-              </div>
-            </div>
-            <div class="cuota-row">
-              <span>36 cuotas</span>
-              <div style="text-align:right;">
-                <strong>USD 646</strong>
-                <small style="display:block;font-size:0.7rem;color:rgba(255,255,255,0.35);">Total USD 26.856</small>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- PLAN 100/100 -->
-        <div class="precio-card" data-reveal data-reveal-delay="3">
-          <p class="precio-plan">Plan 100 / 100</p>
-          <p class="precio-anticipo" style="font-size:2rem;letter-spacing:-0.01em;">Sin anticipo</p>
-          <p class="precio-desc">100% financiado en cuotas</p>
-          <div class="precio-cuotas">
-            <div class="cuota-row">
-              <span>12 cuotas</span>
-              <div style="text-align:right;">
-                <strong>USD 2.000</strong>
-                <small style="display:block;font-size:0.7rem;color:rgba(255,255,255,0.35);">Total USD 24.000</small>
-              </div>
-            </div>
-            <div class="cuota-row">
-              <span>24 cuotas</span>
-              <div style="text-align:right;">
-                <strong>USD 1.100</strong>
-                <small style="display:block;font-size:0.7rem;color:rgba(255,255,255,0.35);">Total USD 26.400</small>
-              </div>
-            </div>
-            <div class="cuota-row">
-              <span>36 cuotas</span>
-              <div style="text-align:right;">
-                <strong>USD 800</strong>
-                <small style="display:block;font-size:0.7rem;color:rgba(255,255,255,0.35);">Total USD 28.800</small>
-              </div>
-            </div>
-            <div class="cuota-row">
-              <span>48 cuotas</span>
-              <div style="text-align:right;">
-                <strong>USD 650</strong>
-                <small style="display:block;font-size:0.7rem;color:rgba(255,255,255,0.35);">Total USD 31.200</small>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- CONTADO -->
-      <div class="precio-contado" data-reveal>
-        <div>
-          <p class="contado-label">💵 Contado Efectivo</p>
-          <p class="contado-descuento">17% de descuento sobre valor lista</p>
-        </div>
-        <p class="contado-precio">USD 19.920</p>
-      </div>
-
-      <!-- CONDICIONES -->
-      <div style="margin-top:var(--space-lg);background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:var(--radius-md);padding:var(--space-md) var(--space-lg);" data-reveal>
-        <p style="font-size:0.72rem;font-weight:600;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:0.75rem;">Condiciones generales</p>
-        <ul style="list-style:none;display:flex;flex-direction:column;gap:0.45rem;">
-          <li style="font-size:0.8rem;color:rgba(255,255,255,0.5);display:flex;align-items:flex-start;gap:0.6rem;"><span style="color:var(--accent);flex-shrink:0;">●</span> Las cuotas se pueden abonar por transferencia bancaria o en efectivo</li>
-          <li style="font-size:0.8rem;color:rgba(255,255,255,0.5);display:flex;align-items:flex-start;gap:0.6rem;"><span style="color:var(--accent);flex-shrink:0;">●</span> Las cuotas son fijas, iguales y consecutivas</li>
-          <li style="font-size:0.8rem;color:rgba(255,255,255,0.5);display:flex;align-items:flex-start;gap:0.6rem;"><span style="color:var(--accent);flex-shrink:0;">●</span> Las cuotas se pueden abonar en pesos al dólar blue del día — <em>dolarhoy.com</em></li>
-          <li style="font-size:0.8rem;color:rgba(255,255,255,0.5);display:flex;align-items:flex-start;gap:0.6rem;"><span style="color:var(--accent);flex-shrink:0;">●</span> Para planes con anticipo del 50% o más, el valor final es menor al de lista</li>
-        </ul>
-        <div style="margin-top:var(--space-md);padding-top:var(--space-md);border-top:1px solid rgba(255,255,255,0.06);display:flex;flex-wrap:wrap;gap:0.5rem 2rem;">
-          <span style="font-size:0.75rem;color:rgba(255,255,255,0.35);">📞 (54) 9299 455-3190</span>
-          <span style="font-size:0.75rem;color:rgba(255,255,255,0.35);">✉️ maurogimenezinmobiliaria@gmail.com</span>
-          <span style="font-size:0.75rem;color:rgba(255,255,255,0.35);">📍 Lote 8 Isla 123 Plottier</span>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
   <!-- INVERSORES -->
   <section class="inversores">
     <div class="container" style="text-align:center;">
@@ -1501,7 +1255,6 @@
       <ul class="footer-links">
         <li><a href="#lugar">Ubicación</a></li>
         <li><a href="#loteo">Loteo</a></li>
-        <li><a href="#precios">Precios</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
       <p class="footer-copy">© 2025 Camino Los Espigones · Plottier, Neuquén</p>
